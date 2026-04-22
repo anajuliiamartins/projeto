@@ -1,0 +1,272 @@
+/* Estilo Geral da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d8b4e2; /* Fundo levemente lilás clarinho */
+    margin: 0;
+}
+
+/* Menu de navegação */
+.menu {
+    background-color: #5e2a84; /* Roxo escuro */
+    text-align: right;
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+    color: #d8b4e2; /* Lilás claro no hover */
+}
+
+/* Seção Banner */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 50vh;
+    overflow: hidden;
+    margin-top: 45px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Seção Sobre Mim */
+.sobre {
+    background-color: #d8b3f7; /* Fundo lilás bem suave */
+    padding: 80px 20px;
+}
+
+.container-sobre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Coluna da imagem - Quadrada (sem border-radius) */
+.sobre-imagem img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 75px;
+    box-shadow: 0 5px 15px rgba(94, 42, 132, 0.3); /* Sombra em tom roxo */
+}
+
+.sobre-texto {
+    max-width: 550px;
+}
+
+.sobre-texto h2 {
+    color: #5e2a84; /* Roxo principal */
+    margin-bottom: 40px;
+    font-size: 2em;
+}
+
+/* Seção Hobbies (Cards) */
+.hobbies {
+    padding: 80px 20px;
+    background-color: #f3dfff;
+    text-align: center;
+}
+
+.hobbies h2 {
+    color: #5e2a84;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hobbies-desc {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Quebra linha no celular */
+    max-width: 9000px;
+    margin: 0 auto;
+}
+
+/* Estilo do Card */
+.hobby-card {
+    background-color: #f3e8f5; /* Fundo lilás */
+    padding: 30px;
+    border: 2px solid #5e2a84; /* Borda roxa para destacar o formato quadrado */
+    border-radius: 0; /* Sem cantos arredondados */
+    flex: 1 1 300px; /* Os cards ficam do mesmo tamanho */
+    text-align: left;
+    box-shadow: 5px 5px 0px #5e2a84; /* Sombra sólida estilo retrô/quadrado */
+    transition: transform 0.2s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-5px); /* Efeito de subir o card ao passar o mouse */
+}
+
+.hobby-card h3 {
+    color: #5e2a84;
+    border-bottom: 2px solid #d8b4e2;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.hobby-card ul, .hobby-card ol {
+    padding-left: 20px;
+    color: #333;
+}
+
+.hobby-card li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+/* Coluna da imagem - Quadrada (sem border-radius) */
+.img-card{
+    width: 100%;
+    max-width: 900px;
+    border-radius: 100px;
+}
+
+
+/* Seção Contato */
+.contato-container {
+    background-color: #f3e8f5;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contato-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contato-info h2 {
+    color: #5e2a84;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+/* Botão do Instagram */
+.redes-sociais {
+    margin-top: 20px;
+}
+
+.btn-instagram {
+    display: inline-block;
+    background-color: transparent;
+    color: #5e2a84;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #5e2a84;
+    border-radius: 0; /* Quadrado */
+    transition: 0.3s;
+}
+
+.btn-instagram:hover {
+    background-color: #5e2a84;
+    color: white;
+}
+
+/* Formulário de Contato */
+.contato-form {
+    max-width: 600px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 2px solid #5e2a84; /* Borda quadrada roxa */
+    border-radius: 0;
+    box-shadow: 5px 5px 0px #5e2a84; /* Sombra sólida igual aos cards */
+}
+
+.contato-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5e2a84;
+}
+
+.contato-form input,
+.contato-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #d8b4e2;
+    border-radius: 0; /* Sem arredondar */
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.contato-form button {
+    background-color: #5e2a84;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0; /* Quadrado */
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.contato-form button:hover {
+    background-color: #37184d;
+}
+
+/* Rodapé */
+footer {
+    background-color: #37184d;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+.cards-imagens {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.img-card {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
